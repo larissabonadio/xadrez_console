@@ -4,9 +4,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using tabuleiro;
-using xadrex;
+using xadrez;
 
-namespace xadrex
+namespace xadrez
 {
     class PartidaDeXadrez
     {

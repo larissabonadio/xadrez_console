@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using tabuleiro;
 
-namespace xadrex
+namespace xadrez
 {
     class Torre : Peca
     {
