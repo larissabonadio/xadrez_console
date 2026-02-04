@@ -1,0 +1,7 @@
+C:\Users\laris\Temp\xadrez_console\xadrez_console\obj\Debug\xadrez_console.csproj.AssemblyReference.cache
+C:\Users\laris\Temp\xadrez_console\xadrez_console\obj\Debug\xadrez_console.csproj.CoreCompileInputs.cache
+C:\Users\laris\Temp\xadrez_console\xadrez_console\bin\Debug\xadrez_console.exe.config
+C:\Users\laris\Temp\xadrez_console\xadrez_console\bin\Debug\xadrez_console.exe
+C:\Users\laris\Temp\xadrez_console\xadrez_console\bin\Debug\xadrez_console.pdb
+C:\Users\laris\Temp\xadrez_console\xadrez_console\obj\Debug\xadrez_console.exe
+C:\Users\laris\Temp\xadrez_console\xadrez_console\obj\Debug\xadrez_console.pdb
